@@ -61,7 +61,7 @@ git clone https://github.com/aasifkhancse/Unit-Currency-Converter.git
 ```
 2. Navigate to the Project Directory
 ```
-cd unit-currency-converter
+cd Unit-Currency-Converter
 ```
 3. Compile the C Program
 
@@ -133,7 +133,7 @@ Currency exchange rates are fixed illustrative values in the current version. Th
 
 Aasif Khan
 
-GitHub: ``` https://github.com/aasifkhancse ```
+GitHub: ``` https://github.com/aasifkhancse```
 
 ⭐ If you find this project useful, consider giving the repository a star!
 
